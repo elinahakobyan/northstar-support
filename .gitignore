@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Secrets
+.env
+.env.*
+
+!.env.example
+
+# Local databases
+*.db
+*.sqlite3
+
+# Testing
+.pytest_cache/
+.coverage
+
+# macOS
+.DS_Store
+
+qdrant_data/
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Local backup of the package's earlier standalone Git history.
+.local-git-backup/
+
+# Local project notes; README is the public project document.
+*.md
+!/README.md

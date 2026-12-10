@@ -1,0 +1,7 @@
+.venv
+frontend/node_modules
+frontend/dist
+*.db
+qdrant_data
+src/ai_support_assistant/qdrant_data
+__pycache__

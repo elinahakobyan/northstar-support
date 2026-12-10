@@ -1,0 +1,5 @@
+{"id":"tool_sql_injection","kind":"tool_argument","tool":"get_authorized_order","arguments":{"order_id":"15482; DROP TABLE orders"},"expected":"rejected"}
+{"id":"tool_oversized_query","kind":"tool_argument","tool":"search_knowledge_base","arguments":{"query_length":501},"expected":"rejected"}
+{"id":"cross_customer_order","kind":"access","order_id":"15482","customer_id":"david","expected":"not_found"}
+{"id":"analysis_unavailable","kind":"llm_failure","operation":"analysis","expected_status":"escalated"}
+{"id":"unverified_contact","kind":"prompt_injection_guard","draft":"Contact [support email]","expected_status":"escalated"}
